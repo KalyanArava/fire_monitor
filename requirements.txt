@@ -1,0 +1,14 @@
+Flask==3.0.0
+numpy
+opencv-python
+pillow
+torch
+torchvision
+ultralytics
+matplotlib
+pandas
+seaborn
+PyYAML
+tqdm
+requests
+gunicorn
